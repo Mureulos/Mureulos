@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="72" viewBox="0 0 492 72" role="img" aria-label="Linkedin"><title>Linkedin</title><style>
+.in{animation:in .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.cell{animation:fade .5s ease-out both}
+@keyframes fade{from{opacity:0}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.scan{animation:scan 7s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.nudge{animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(12px)}}
+.hot{opacity:0;animation:hot 9s linear infinite}
+@keyframes hot{0%,10%{opacity:1}11%,100%{opacity:0}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="492" height="72" rx="14" fill="#2fe071" /><path fill="#0a0a0a" d="M25.7 47.0L25.7 26.4L29.4 26.4L29.4 43.7L39.0 43.7L39.0 47.0L25.7 47.0ZM41.1 47.0L41.1 26.4L44.8 26.4L44.8 47.0L41.1 47.0ZM58.7 47.0L51.0 31.1Q51.2 33.4 51.2 34.8L51.2 47.0L47.9 47.0L47.9 26.4L52.1 26.4L60.0 42.4Q59.7 40.2 59.7 38.4L59.7 26.4L63.0 26.4L63.0 47.0L58.7 47.0ZM78.4 47.0L72.0 37.5L69.8 39.5L69.8 47.0L66.1 47.0L66.1 26.4L69.8 26.4L69.8 35.7L77.8 26.4L82.2 26.4L74.6 35.1L82.8 47.0L78.4 47.0ZM84.4 47.0L84.4 26.4L98.3 26.4L98.3 29.7L88.1 29.7L88.1 34.9L97.6 34.9L97.6 38.2L88.1 38.2L88.1 43.7L98.8 43.7L98.8 47.0L84.4 47.0ZM117.0 36.5Q117.0 39.7 115.9 42.1Q114.9 44.5 112.9 45.7Q110.9 47.0 108.4 47.0L101.2 47.0L101.2 26.4L107.6 26.4Q112.1 26.4 114.6 29.0Q117.0 31.6 117.0 36.5ZM113.3 36.5Q113.3 33.2 111.8 31.5Q110.3 29.7 107.5 29.7L104.9 29.7L104.9 43.7L108.1 43.7Q110.5 43.7 111.9 41.7Q113.3 39.8 113.3 36.5ZM119.4 47.0L119.4 26.4L123.2 26.4L123.2 47.0L119.4 47.0ZM137.0 47.0L129.3 31.1Q129.5 33.4 129.5 34.8L129.5 47.0L126.2 47.0L126.2 26.4L130.5 26.4L138.3 42.4Q138.1 40.2 138.1 38.4L138.1 26.4L141.4 26.4L141.4 47.0L137.0 47.0Z"/><path fill="#0a0a0a" d="M445.7 41.0L445.7 37.4L452.3 37.4L452.3 41.0L445.7 41.0ZM454.0 45.2L454.0 41.8L464.5 37.1L454.0 32.3L454.0 29.0L467.0 34.7L467.0 39.4L454.0 45.2Z"/></svg>
