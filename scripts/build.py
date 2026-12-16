@@ -41,6 +41,7 @@ ABOUT = [
     "",
     "Coding since 2020, out of curiosity.",
 ]
+SHOW_REPOS = False  # set to True to bring the project cards back
 # The four most recently pushed repositories are featured automatically.
 # Optional nicer text for a repo: name -> (tag, [line, line]). Others use their GitHub description.
 NOTES = {
@@ -304,7 +305,7 @@ def readme(repos):
            img("activity", "Contributions in the last year"),
            img("metrics", "Repository and language statistics")]
     cells = [f'<a href="{r["html_url"]}">{img(f"repo-{i+1}", r["name"], "49%")}</a>'
-             for i, r in enumerate(featured(repos))]
+             for i, r in enumerate(featured(repos) if SHOW_REPOS else [])]
     out += [f'<p align="center">{" ".join(cells[i:i+2])}</p>' for i in range(0, len(cells), 2)]
     out.append('<p align="center">' + " ".join(
         f'<a href="{url}">{img("link-" + slug, label.title(), "49%")}</a>' for slug, label, url in LINKS) + "</p>")
@@ -316,5 +317,7 @@ if __name__ == "__main__":
     days, user, repos = contributions(), api(f"/users/{USER}"), api(f"/users/{USER}/repos?per_page=100")
     for old in (ROOT / "assets").glob("repo-*.svg"):
         old.unlink()
-    hero(); about(); stack(); activity(days); metrics(user, repos); repo_cards(repos); buttons(); readme(repos)
+    hero(); about(); stack(); activity(days); metrics(user, repos); if SHOW_REPOS:
+        repo_cards(repos)
+    buttons(); readme(repos)
     print("built", len(list((ROOT / "assets").glob("*.svg"))), "cards")
