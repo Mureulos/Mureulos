@@ -10,8 +10,4 @@
 
 <img src="assets/metrics.svg" width="100%" alt="Repository and language statistics">
 
-<p align="center"><a href="https://github.com/Mureulos/picpay-challenge"><img src="assets/repo-1.svg" width="49%" alt="picpay-challenge"></a> <a href="https://github.com/Mureulos/translate-app-api"><img src="assets/repo-2.svg" width="49%" alt="translate-app-api"></a></p>
-
-<p align="center"><a href="https://github.com/Mureulos/translate-app-web"><img src="assets/repo-3.svg" width="49%" alt="translate-app-web"></a> <a href="https://github.com/Mureulos/btg-pactual-challenge"><img src="assets/repo-4.svg" width="49%" alt="btg-pactual-challenge"></a></p>
-
 <p align="center"><a href="https://linkedin.com/in/murilo-jgs/"><img src="assets/link-linkedin.svg" width="49%" alt="Linkedin"></a> <a href="https://github.com/Mureulos?tab=repositories"><img src="assets/link-repos.svg" width="49%" alt="All Repositories"></a></p>

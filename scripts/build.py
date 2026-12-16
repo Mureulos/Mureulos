@@ -317,7 +317,8 @@ if __name__ == "__main__":
     days, user, repos = contributions(), api(f"/users/{USER}"), api(f"/users/{USER}/repos?per_page=100")
     for old in (ROOT / "assets").glob("repo-*.svg"):
         old.unlink()
-    hero(); about(); stack(); activity(days); metrics(user, repos); if SHOW_REPOS:
+    hero(); about(); stack(); activity(days); metrics(user, repos)
+    if SHOW_REPOS:
         repo_cards(repos)
     buttons(); readme(repos)
     print("built", len(list((ROOT / "assets").glob("*.svg"))), "cards")
