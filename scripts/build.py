@@ -162,8 +162,8 @@ def hero():
     sx = min(0.86, 920 / SANS.width("MURILO GONZAGA", size, -size * .015))
     b += [anim("in", head("MURILO GONZAGA", 36, 232, size, sx=sx), .1),
           text("INITIALIZATION PHASE:", 40, 290, 27, INK),
-          anim("in", text("FULL-STACK DEV", 40 + MONO.width("INITIALIZATION PHASE: ", 27), 290, 27, ACCENT), .5),
-          anim("blink", rect(48 + MONO.width("INITIALIZATION PHASE: FULL-STACK DEV", 27), 268, 14, 26, ACCENT)),
+          anim("in", text("FULL STACK DEV", 40 + MONO.width("INITIALIZATION PHASE: ", 27), 290, 27, ACCENT), .5),
+          anim("blink", rect(48 + MONO.width("INITIALIZATION PHASE: FULL STACK DEV", 27), 268, 14, 26, ACCENT)),
           rect(40, 318, 920, 1, LINE),
           text("[LOC: SAO PAULO, BR]   [SINCE: 2020]   [USER: @MUREULOS]", 40, 351, 13, DIM),
           barcode(770, 332, 190, 28, "hero", DIM)]
